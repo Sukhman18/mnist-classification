@@ -1,23 +1,29 @@
 # MNIST digit classification
 
-compared two approaches on the classic handwritten digits dataset from sklearn.
+single notebook comparing two approaches on handwritten digit recognition.
 
-## what's here
+## what's inside
 
-- **svm-classifier.ipynb** — support vector machine with hyperparameter tuning, confusion matrix, and accuracy metrics
-- **neural-network.ipynb** — multi-layer perceptron (MLPClassifier) for comparison against the SVM approach
+**mnist-classification.ipynb** walks through:
+- data exploration and visualization
+- SVM with RBF kernel + hyperparameter tuning
+- multi-layer perceptron neural network
+- side-by-side accuracy comparison and confusion matrices
+- error analysis — which digits each model struggles with
 
-## setup
+the neural net usually edges out the SVM, but both perform well on this clean dataset.
+
+## run it
 
 ```bash
-pip install scikit-learn numpy matplotlib pandas jupyter
-jupyter notebook
+pip install scikit-learn numpy matplotlib jupyter
+jupyter notebook mnist-classification.ipynb
 ```
 
 ## dataset
 
-using sklearn's built-in `load_digits()` — 8x8 pixel images of handwritten digits 0-9
+sklearn's built-in `load_digits()` — 8×8 pixel grayscale images of handwritten digits 0-9.
 
 ---
 
-*part of my big data & AI post-grad coursework*
+*built during my post-grad data analytics coursework*
